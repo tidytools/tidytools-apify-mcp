@@ -1,5 +1,7 @@
 # TidyTools for AI agents (remote MCP)
 
+[![mcptry](https://mcptry.com/badge/io.github.tidytools/tidytools-free)](https://mcptry.com/servers/io.github.tidytools/tidytools-free)
+
 Forty-four pay-per-use tools that any MCP client (Claude, Cursor, VS Code, n8n AI Agent, ...) can call through Apify's hosted MCP server. Nothing to install: add one URL.
 
 ```
